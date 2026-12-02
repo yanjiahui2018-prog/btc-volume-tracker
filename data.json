@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-01 09:38:29 UTC",
+  "updated_at": "2026-12-02 16:29:07 UTC",
   "summary": {
-    "total_volume_usd": 127997711520,
+    "total_volume_usd": 92320633199,
     "shares": {
-      "crypto_spot": 27.14,
-      "crypto_derivatives": 67.85,
-      "cme_futures": 2.8,
-      "us_etf": 2.21
+      "crypto_spot": 27.27,
+      "crypto_derivatives": 68.19,
+      "cme_futures": 3.99,
+      "us_etf": 0.55
     },
     "raw_usd": {
-      "crypto_spot": 34737602706,
-      "crypto_derivatives": 86844006765,
-      "cme_futures": 3583027350,
-      "us_etf": 2833074699
+      "crypto_spot": 25179883546,
+      "crypto_derivatives": 62949708865,
+      "cme_futures": 3680824875,
+      "us_etf": 510215913
     }
   },
   "history": [
@@ -1304,6 +1304,21 @@
         "crypto_derivatives": 67.85,
         "cme_futures": 2.8,
         "us_etf": 2.21
+      }
+    },
+    {
+      "date": "2026-12-02",
+      "raw_usd": {
+        "crypto_spot": 25179883546,
+        "crypto_derivatives": 62949708865,
+        "cme_futures": 3680824875,
+        "us_etf": 510215913
+      },
+      "shares": {
+        "crypto_spot": 27.27,
+        "crypto_derivatives": 68.19,
+        "cme_futures": 3.99,
+        "us_etf": 0.55
       }
     }
   ]
